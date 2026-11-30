@@ -2,7 +2,7 @@ import { useEffect, useState, useCallback } from 'react';
 import { db } from '../../firebase/config.js';
 import { FormularioContainer } from '../formularioProductos/FormularioContainer.jsx';
 import { collection, getDocs, deleteDoc, doc } from 'firebase/firestore';
-import { Alerta } from '../componentes/mensaje/Alerta.jsx';  
+import { Alerta } from '../mensaje/Alerta.jsx';
 
 const Gestion = () => {
     const [productos, setProductos] = useState([]);
